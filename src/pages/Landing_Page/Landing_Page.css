@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Geo&display=swap');
+
+.Title {
+  font-family: 'Geo', sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+  color: rgb(255, 255, 255);
+  position: fixed;
+  top: 110px;
+  left: 45%;
+  transform: translateX(-50%);
+  letter-spacing: 10px;
+  
+}
+
+.Subtitle {
+  font-family: 'Geo', sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  color: rgb(255, 255, 255);
+  position: fixed;
+  top: 165px;
+  left: 45%;
+  transform: translateX(-50%);
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden; /* ensures no scrollbars */
+}
+
+.Work {
+  font-family: 'Geo', sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  color: rgb(255, 255, 255);
+  position: fixed;
+  top: 185px;
+  left: 45%;
+  transform: translateX(-50%);
+}
