@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Geo&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inder&display=swap');
+
+/* ============================= */
+/* Main Achievements Section */
+/* ============================= */
+.Achievements_Page {
+  background: url("../../components/Images/neptune.png") no-repeat center center fixed;
+  background-size: cover;
+
+  width: 100vw;
+  height: 100vh;
+
+  display: flex;
+  justify-content: flex-start;      /* align card left like Skills/Experience */
+  align-items: center;
+  padding-left: 80px;
+}
+
+/* ============================= */
+/* Achievements Card */
+/* ============================= */
+.Achievements_Card {
+  max-width: 520px;
+  height: 430px;                    /* fixed height for scroll */
+  padding: 35px;
+
+  border-radius: 18px;
+  border: 2px solid #4db5ff;
+  background: rgba(0, 0, 0, 0.8);
+
+  color: white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+
+  display: flex;
+  flex-direction: column;
+
+  transition: transform 0.3s ease;
+}
+
+.Achievements_Card:hover {
+  transform: scale(1.02);
+}
+
+/* ============================= */
+/* Title */
+/* ============================= */
+.Achievements_Title {
+  font-size: 25px;
+  font-weight: bold;
+  color: #d4d44a;                   /* same yellow highlight */
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+/* ============================= */
+/* Scrollable Content */
+/* ============================= */
+.Achievements_Content {
+  font-family: 'Inder', sans-serif;
+  font-size: 20px;
+  line-height: 1.6;
+  color: #ffffff;
+
+  overflow-y: auto;                 /* 🔥 internal scroll */
+  padding-right: 10px;
+}
+
+/* Paragraph spacing */
+.Achievements_Content p {
+  margin-bottom: 14px;
+}
+
+/* ============================= */
+/* Scrollbar Styling */
+/* ============================= */
+.Achievements_Content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.Achievements_Content::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.Achievements_Content::-webkit-scrollbar-thumb {
+  background: #4db5ff;
+  border-radius: 10px;
+}
+
+/* ============================= */
+/* Optional Scroll Hint */
+/* ============================= */
+.Scroll_Hint {
+  font-size: 12px;
+  color: #aaa;
+  margin-bottom: 10px;
+}

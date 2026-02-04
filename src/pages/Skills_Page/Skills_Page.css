@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Geo&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inder&display=swap');
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  font-family: 'Geo', sans-serif;
+}
+
+.Skills_Page {
+  background: url("../../components/Images/Jupiter.jpg") no-repeat center center fixed;
+  background-size:cover;
+  width: 100vw;
+  height: 100vh;
+
+  display: flex;             /* centers the card */
+  justify-content: flex-start; /* aligns left like in your figma */
+  align-items: center;
+  padding-left: 80px;        /* move card slightly away from edge */
+}
+
+.Skills_Card {
+  background: rgba(0, 0, 0, 0.8); /* dark background with transparency */
+  border: 2px solid #4db5ff;      /* border color (adjust to match Figma) */
+  border-radius: 15px;            /* rounded corners */
+  padding: 30px;
+  max-width: 500px;
+  color: white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+
+}
+
+.Skills_Card:hover {
+   transform: scale(1.02);
+}
+
+.Skills_Title {
+  font-size: 25px;
+  font-weight: bold;
+  color: #d4d44a; /* yellowish highlight like in Figma */
+  margin-bottom: 15px;
+
+}
+
+
+.Skills_Content {
+  font-family: 'Inder', sans-serif;
+  font-size: 20px;
+  line-height: 1.6;
+  color: #ffffff;
+}
+
+

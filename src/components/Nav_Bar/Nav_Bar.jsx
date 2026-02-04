@@ -1,18 +1,21 @@
 import React from "react";
-import './Nav_Bar.css';
+import { useNavigate } from "react-router-dom";
+import "./Nav_Bar.css";
 
 const Nav_Bar = () => {
-    return (
-        <div className="NavBar">
-            <ul>
-                <li>Home</li>
-                <li>About Me</li>
-                <li>Projects</li>
-                <li>Skills</li>
-                <li>Other Works</li>
-            </ul>
-        </div>
-    )
-}
+  const navigate = useNavigate();
+
+  return (
+    <div className="NavBar">
+      <ul>
+        <li onClick={() => navigate("/")}>Home</li>
+        <li onClick={() => navigate("/about")}>About Me</li>
+        <li onClick={() => navigate("/projects")}>Projects</li>
+        <li onClick={() => navigate("/skills")}>Skills</li>
+        <li onClick={() => navigate("/otherworks")}>Other Works</li>
+      </ul>
+    </div>
+  );
+};
 
 export default Nav_Bar;
